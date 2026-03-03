@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Jogos Online Sonic Digital Circus</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="start-screen">
+        <img src="img/cover.jpg" id="cover-image">
+        <button id="play-button">* Jogar</button>
+        <audio id="bell-sound" src="audio/bell.mp3" preload="auto"></audio>
+        <audio id="go-sound" src="audio/go.mp3" preload="auto"></audio>
+        <div id="countdown"></div>
+        <p id="instructions">Use A e D ou ← e → para mover o Mario e a tecla de espaço ou ↑ para pular.</p>
+        <audio id="start-music" src="audio/weirdbirds.mp3" loop hidden></audio>
+    </div>
+
+    <div class="game-board">
+        <audio id="background-music" src="audio/overworld.mp3" loop></audio>
+        <div class="parallax-container">
+            <div class="background-board">
+                <img src="img/toby-balloon.gif" class="balloon">
+                <img src="img/tree.gif" class="tree" id="tree1">
+                <img src="img/tree.gif" class="tree" id="tree2">
+                <img src="img/tree.gif" class="tree" id="tree3">
+                <img src="img/tree.gif" class="tree" id="tree4">
+            </div>
+            <div class="background-board">
+                <img src="img/toby-balloon.gif" class="balloon">
+                <img src="img/tree.gif" class="tree" id="tree1">
+                <img src="img/tree.gif" class="tree" id="tree2">
+                <img src="img/tree.gif" class="tree" id="tree3">
+                <img src="img/tree.gif" class="tree" id="tree4">
+            </div>
+        </div>
+
+        <img src="img/bg-clouds.png" class="clouds" id="clouds">
+        <img src="img/toby-what.gif" class="huh">
+        <img src="img/pipe.png" class="pipe">
+        <img src="img/mario-walk.gif" class="mario">
+        <audio id="jump-sound" src="audio/jump.ogg" preload="auto"></audio>
+        <audio id="death-sound" src="audio/mario-hit.mp3" preload="auto"></audio>
+        <audio id="bark" src="audio/bark.mp3"></audio>
+        <audio id="car-sound" src="audio/car.mp3"></audio>
+        <img src="img/toby-maraca.gif" class="maraca">
+        <audio id="swing" src="audio/swing.mp3"></audio>
+        <img src="img/potassium.gif" class="banana" />
+        <audio id="banana-sound" src="audio/collect.mp3" preload="auto"></audio>
+
+        <div id="score-container">
+            <div id="score">Pontuação: 0</div>
+            <div id="rope"></div>
+            <audio id="whistle-sound" src="audio/whistle.mp3" preload="auto"></audio>
+        </div>
+    </div>
+
+    <div class="dirt"></div>
+    <div class="explosion">
+        <img src="img/explosion.gif">
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
